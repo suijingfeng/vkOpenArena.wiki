@@ -1,7 +1,7 @@
 The rendering process has five steps:
 
 
-**1. Determine the set of visible faces. **
+**1. Determine the set of visible faces.**
 
 **2. Partition the visible faces into transparent and opaque lists. **
 
