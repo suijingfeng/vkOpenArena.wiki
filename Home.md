@@ -1,1 +1,2 @@
 Welcome to the sepol wiki!
+QUAKE3引擎相关的资料和文档越来越少，创建这个WIFI来收集保留QUAKE3相关的文档，供学习开发交流之用
